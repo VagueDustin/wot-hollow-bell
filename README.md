@@ -57,6 +57,7 @@ Highlights:
 - **Situational lines**: first blood, kills (including rams and fire), damage milestones, a Kolobanov setup, odd deaths, friendly fire, base capture, two minutes left, tank intros, comebacks, Ace and First Class, medals, win and loss streaks, a garage greeting, and more. Full list below.
 - **She waits her turn.** Her lines go through the game's own voice queue, so she does not talk over herself in a busy fight, and a line that is no longer relevant is dropped.
 - **Callouts first, flavour second.** Most lines tell you what happened. About a third lean on WoT memes and the bounces, non-pens and deaths are coy and personal.
+- **She outranks special commanders.** Pick her once and she stays your voice in every tank.
 - Voice routed through the game's crew voice bus, so the in-game **voice volume slider works**.
 
 ---
@@ -106,6 +107,8 @@ World of Tanks\na\
 1. **Settings > Sound**.
 2. Under **voice messages**, pick **Hollow Bell**.
 3. Play a battle. You should hear her map intro during the countdown.
+
+With Hollow Bell selected she also stays your voice in tanks with special commanders (event crews, crew skins with their own voice), which would normally swap in their own voice. Pick any other voice and special commanders work as usual.
 
 The spotted mod needs no setting: it plays on every sixth sense trigger whatever voice is selected, and the icon is always replaced. The map and situational lines only play while Hollow Bell is the selected crew voice.
 
