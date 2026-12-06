@@ -71,8 +71,8 @@ Two independent `.wotmod` files. Install one or both.
 
 | Mod | File | What it does |
 |---|---|---|
-| **Crew voice** | `vaguedustin.hollowbell_voice_1.1.0.wotmod` (about 37 MB) | Adds **Hollow Bell** to Settings > Sound > voice messages. It is an extra choice and replaces nothing, so you can switch back to the stock crew at any time. Includes a small script that adds map intros and situational lines (below). |
-| **Spotted** | `vaguedustin.hollowbell_sixthsense_1.1.0.wotmod` (about 0.7 MB) | When you are spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes the sticker at the top of this page. Works with whatever crew voice you use. |
+| **Crew voice** | `vaguedustin.hollowbell_voice_1.1.1.wotmod` (about 37 MB) | Adds **Hollow Bell** to Settings > Sound > voice messages. It is an extra choice and replaces nothing, so you can switch back to the stock crew at any time. Includes a small script that adds map intros and situational lines (below). |
+| **Spotted** | `vaguedustin.hollowbell_sixthsense_1.1.1.wotmod` (about 0.7 MB) | When you are spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes the sticker at the top of this page. Works with whatever crew voice you use. |
 
 Highlights:
 
@@ -118,8 +118,8 @@ After a game patch, just run the installer again: it reads the new version from 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.hollowbell_voice_1.1.0.wotmod
-      vaguedustin.hollowbell_sixthsense_1.1.0.wotmod
+      vaguedustin.hollowbell_voice_1.1.1.wotmod
+      vaguedustin.hollowbell_sixthsense_1.1.1.wotmod
 ```
 
 > [!IMPORTANT]
