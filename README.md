@@ -16,7 +16,7 @@
 <img src="https://img.shields.io/badge/World%20of%20Tanks-2.4.2.1-c9a227?style=flat-square" alt="World of Tanks 2.4.2.1">
 <img src="https://img.shields.io/badge/tested%20on-NA%20Steam%20client-1b2a4a?style=flat-square" alt="Tested on the NA Steam client">
 <img src="https://img.shields.io/badge/format-.wotmod-1b2a4a?style=flat-square" alt=".wotmod">
-<img src="https://img.shields.io/badge/voice%20lines-621-c9a227?style=flat-square" alt="621 voice lines">
+<img src="https://img.shields.io/badge/voice%20lines-917-c9a227?style=flat-square" alt="917 voice lines">
 <img src="https://img.shields.io/badge/maps-52-c9a227?style=flat-square" alt="52 maps">
 <img src="https://img.shields.io/badge/XVM%20%2F%20Aslain-compatible-2e7d32?style=flat-square" alt="Works with XVM and Aslain's modpack">
 <img src="https://img.shields.io/badge/license-all%20rights%20reserved-8b0000?style=flat-square" alt="All rights reserved">
@@ -46,15 +46,16 @@ Two independent `.wotmod` files. Install one or both.
 
 | Mod | File | What it does |
 |---|---|---|
-| **Crew voice** | `vaguedustin.hollowbell_voice_1.0.0.wotmod` (about 24 MB) | Adds **Hollow Bell** to Settings > Sound > voice messages. It is an extra choice and replaces nothing, so you can switch back to the stock crew at any time. Includes a small script that adds map intros and situational lines (below). |
-| **Spotted** | `vaguedustin.hollowbell_sixthsense_1.0.0.wotmod` (about 0.8 MB) | When you are spotted, Bell says so (with a small bell chime), and the light bulb icon becomes the sticker at the top of this page. Works with whatever crew voice you use. |
+| **Crew voice** | `vaguedustin.hollowbell_voice_1.1.0.wotmod` (about 37 MB) | Adds **Hollow Bell** to Settings > Sound > voice messages. It is an extra choice and replaces nothing, so you can switch back to the stock crew at any time. Includes a small script that adds map intros and situational lines (below). |
+| **Spotted** | `vaguedustin.hollowbell_sixthsense_1.1.0.wotmod` (about 0.7 MB) | When you are spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes the sticker at the top of this page. Works with whatever crew voice you use. |
 
 Highlights:
 
 - **All 55 stock crew events** voiced: shots, penetrations, ricochets, non-pens, module and crew damage, fires, kills, ammo rack, base capture, and the rest. A selectable voice has to cover every event or the missing ones go silent, so none are skipped.
 - **Several takes per event**, shuffled with "avoid repeating", so you do not hear the same line twice in a row.
-- **Map intros for 52 maps** during the countdown (3 lines each), including the 2024 reworks, Grand Battle maps, and a generic line for any map added after this release.
-- **Situational lines**: first blood, killing an arty, 3 and 5 kills, last ally alive, last enemy left, low health (25 %), victory, defeat and draw.
+- **Map intros for 52 maps** during the countdown (6 lines each), including the 2024 reworks, Grand Battle maps, and a generic line for any map added after this release.
+- **Situational lines**: first blood, kills (including rams and fire), damage milestones, a Kolobanov setup, odd deaths, friendly fire, base capture, two minutes left, tank intros, comebacks, Ace and First Class, medals, win and loss streaks, a garage greeting, and more. Full list below.
+- **She waits her turn.** Her lines go through the game's own voice queue, so she does not talk over herself in a busy fight, and a line that is no longer relevant is dropped.
 - **Callouts first, flavour second.** Most lines tell you what happened. About a third lean on WoT memes and the bounces, non-pens and deaths are coy and personal.
 - Voice routed through the game's crew voice bus, so the in-game **voice volume slider works**.
 
@@ -74,6 +75,8 @@ Not found? Press **Add folder...** and pick the folder that has `WorldOfTanks.ex
 > [!NOTE]
 > The installer is not code-signed, so Windows SmartScreen may say "Windows protected your PC". Click **More info > Run anyway**. It only copies two `.wotmod` files into your game's `mods` folder.
 
+The installer checks this page for a newer version when it opens, and the mod does too when you reach the garage, so you will see a notice when an update is out.
+
 After a game patch, just run the installer again: it reads the new version from the game and installs into the right folder.
 
 ### Manual install
@@ -89,8 +92,8 @@ After a game patch, just run the installer again: it reads the new version from 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.hollowbell_voice_1.0.0.wotmod
-      vaguedustin.hollowbell_sixthsense_1.0.0.wotmod
+      vaguedustin.hollowbell_voice_1.1.0.wotmod
+      vaguedustin.hollowbell_sixthsense_1.1.0.wotmod
 ```
 
 > [!IMPORTANT]
@@ -123,22 +126,34 @@ A few examples, picked at random:
 | Low health | "Low health. Stop peeking." |
 | Victory | "We won. *(laughs)* Rigged in our favor for once." |
 
-She has 621 lines in total, several takes for every event.
+She has 917 lines in total, several takes for every event.
 
 ### When the situational lines play
 
 | Event | Trigger | Limit |
 |---|---|---|
 | `bell_map_<map>` | about 2 s into the pre-battle countdown | once per battle |
+| `bell_tank_<tank>` | countdown, in one of 12 famous tanks (KV-2, Type 5, Maus, Bat.-Chat., Obj. 268, FV4005, FV215b 183, Jg.Pz. E 100, Chrysler K, BZ-176, T95, Grille 15) | once |
 | `bell_first_blood` | your kill is the first of the battle | once |
+| `bell_kill_ram`, `bell_kill_fire` | you kill by ramming or by fire | once each |
 | `bell_arty_killed` | you kill an SPG | once |
 | `bell_kills_3`, `bell_kills_5` | your third and fifth kills | once each |
-| `bell_last_alive` | you are the last tank on your team | once |
+| `bell_damage_1k`, `bell_damage_3k`, `bell_damage_own_hp` | your damage passes 1,000, 3,000, or your own tank's health | once each |
+| `bell_kolobanov` | you are the last tank on your team against five or more | once |
+| `bell_last_alive` | you are the last tank on your team against fewer than five | once |
 | `bell_last_enemy` | one enemy left | once |
 | `bell_low_hp` | your health drops to 25 % or less | once |
-| `bell_victory`, `bell_defeat`, `bell_draw` | the battle ends | once |
+| `bell_friendly_fire` | an ally damages you | once |
+| `bell_base_enemy_capping`, `bell_base_we_capping` | a base capture starts, ours or theirs | once each |
+| `bell_two_minutes` | two minutes left on the clock | once |
+| `bell_death_drowned`, `bell_death_overturn`, `bell_death_fall` | you drown, flip over, or fall off the map | once |
+| `bell_victory`, `bell_defeat`, `bell_draw`, `bell_comeback` | the battle ends; comeback when you won after being 3 or more tanks down | once |
+| `bell_ace`, `bell_first_class` | Ace Tanker or First Class at the end | once |
+| `bell_medal_kolobanov`, `bell_medal_pool`, `bell_medal_high_caliber`, `bell_medal_top_gun` | you earn that medal | once each |
+| `bell_streak_win3`, `bell_streak_loss3` | three wins or three losses in a row this session | once per streak |
+| `bell_greeting` | first time you reach the garage | once per session |
 
-Kill lines wait about 2.3 s so the stock kill callout finishes first. Lines are spaced 4.5 s apart, and a line that would play more than 6 s late is dropped rather than played out of context.
+In battle her lines join the game's voice queue with the stock callouts, so they wait for whatever is already playing. Urgent ones (two minutes, base capture, Kolobanov) jump ahead, and a line that waits too long is dropped. End-of-battle lines, medals and streaks need you to stay in the battle until the results screen; ammo rack kills cannot be told apart from normal kills, and damage only counts on tanks you can see.
 
 ---
 
