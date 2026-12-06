@@ -27,8 +27,33 @@ Provided by VagueDustin Enterprises™.
 
 ---
 
+## Not just another voice pack
+
+Most crew voice mods re-record the game's built-in callouts, and that's where they stop: the same ~55 events every voice gets. Hollow Bell voices all of those too, and then goes further. A small script watches your battle and gives her **over 500 lines of her own** for moments the game has no voice line for: the map you loaded into, the tank you brought, being alone against five, drowning, getting shot by your own team, a comeback, a losing streak, a medal. She even keeps her voice when you drive a tank with a special commander.
+
+Press **Play** to hear her (the clip opens and plays in your browser):
+
+| What's happening | Hollow Bell | Listen |
+|---|---|---|
+| Loading into Prokhorovka | "Prokhorovka. Every bush has a TD in it. Assume so." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/prokhorovka.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: prokhorovka"></a> |
+| Loading into Mines | "Mines. King of the hill, for about ninety seconds." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/mines.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: mines"></a> |
+| Spawning in a KV-2 | "KV-2. Derp gun loaded. Pray." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kv2.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: kv2"></a> |
+| Spawning in a BZ-176 | "BZ-176. Everyone's going to report us." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/bz176.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: bz176"></a> |
+| Last tank alive against five | "Kolobanov setup. *(whispers)* No pressure." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kolobanov.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: kolobanov"></a> |
+| You drive into the lake | "Glub glub. *(sighs)* Lovely." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/drowned.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: drowned"></a> |
+| An ally shoots you | "That was a blue tank. Report button exists." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/friendly-fire.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: friendly-fire"></a> |
+| You win from 3+ tanks down | "Comeback win. They'll be salty." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/comeback.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: comeback"></a> |
+| Your third loss in a row | "Three losses. Want to go get a snack?" | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/loss-streak.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: loss-streak"></a> |
+| You earn Ace Tanker | "Ace Tanker. I'll pretend I'm not impressed." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/ace.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: ace"></a> |
+| You log in to the garage | "There you are. I was getting bored." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/greeting.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: greeting"></a> |
+
+Every map has 6 intros, 12 famous tanks have their own, and every situation has several takes, so she rarely repeats herself. [Full list of situations](#when-the-situational-lines-play).
+
+---
+
 ## Contents
 
+- [Not just another voice pack](#not-just-another-voice-pack)
 - [What's inside](#whats-inside)
 - [Install](#install)
 - [Using it in game](#using-it-in-game)
