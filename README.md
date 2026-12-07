@@ -6,20 +6,21 @@
 
 **A selectable crew voice, a spotted callout and a spotted icon, all Hollow Bell from Factions of Fate.**
 
-<a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest/download/HollowBell-Setup.exe"><img src="https://img.shields.io/badge/Download-one--click%20installer-c9a227?style=for-the-badge&logo=windows&logoColor=white" alt="Download the one-click installer"></a>
-<a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest"><img src="https://img.shields.io/badge/Releases-.wotmod%20files-1b2a4a?style=for-the-badge&logo=github&logoColor=white" alt="All release files"></a>
-<a href="#install"><img src="https://img.shields.io/badge/Install-guide-1b2a4a?style=for-the-badge" alt="Install guide"></a>
-<a href="#whats-inside"><img src="https://img.shields.io/badge/Features-what%27s%20inside-1b2a4a?style=for-the-badge" alt="Features"></a>
+<a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest/download/HollowBell-Setup.exe"><img src="art/badges/download-installer.svg" alt="Download the one-click installer"></a>
+<a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest"><img src="art/badges/releases.svg" alt="All release files"></a>
+<a href="https://wgmods.net/8307/"><img src="art/badges/wgmods.svg" alt="Hollow Bell on WGmods, Wargaming's official mod site"></a>
+<a href="#install"><img src="art/badges/install-guide.svg" alt="Install guide"></a>
+<a href="#whats-inside"><img src="art/badges/features.svg" alt="Features"></a>
 
 <a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest"><img src="https://img.shields.io/github/v/release/VagueDustin/wot-hollow-bell?style=flat-square&color=c9a227&label=release" alt="Latest release"></a>
 <a href="https://github.com/VagueDustin/wot-hollow-bell/releases"><img src="https://img.shields.io/github/downloads/VagueDustin/wot-hollow-bell/total?style=flat-square&color=1b2a4a" alt="Downloads"></a>
-<img src="https://img.shields.io/badge/World%20of%20Tanks-2.4.2.1-c9a227?style=flat-square" alt="World of Tanks 2.4.2.1">
-<img src="https://img.shields.io/badge/tested%20on-NA%20Steam%20client-1b2a4a?style=flat-square" alt="Tested on the NA Steam client">
-<img src="https://img.shields.io/badge/format-.wotmod-1b2a4a?style=flat-square" alt=".wotmod">
-<img src="https://img.shields.io/badge/voice%20lines-917-c9a227?style=flat-square" alt="917 voice lines">
-<img src="https://img.shields.io/badge/maps-52-c9a227?style=flat-square" alt="52 maps">
-<img src="https://img.shields.io/badge/XVM%20%2F%20Aslain-compatible-2e7d32?style=flat-square" alt="Works with XVM and Aslain's modpack">
-<img src="https://img.shields.io/badge/license-all%20rights%20reserved-8b0000?style=flat-square" alt="All rights reserved">
+<img src="art/badges/wot-version.svg" alt="World of Tanks 2.4.2.1">
+<img src="art/badges/tested-on.svg" alt="Tested on the NA Steam client">
+<img src="art/badges/format.svg" alt=".wotmod">
+<img src="art/badges/voice-lines.svg" alt="917 voice lines">
+<img src="art/badges/maps.svg" alt="52 maps">
+<img src="art/badges/xvm-aslain.svg" alt="Works with XVM and Aslain's modpack">
+<img src="art/badges/license.svg" alt="All rights reserved">
 
 Provided by VagueDustin Enterprises™.
 
@@ -35,17 +36,17 @@ Press **Play** to hear her (the clip opens and plays in your browser):
 
 | What's happening | Hollow Bell | Listen |
 |---|---|---|
-| Loading into Prokhorovka | "Prokhorovka. Every bush has a TD in it. Assume so." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/prokhorovka.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: prokhorovka"></a> |
-| Loading into Mines | "Mines. King of the hill, for about ninety seconds." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/mines.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: mines"></a> |
-| Spawning in a KV-2 | "KV-2. Derp gun loaded. Pray." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kv2.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: kv2"></a> |
-| Spawning in a BZ-176 | "BZ-176. Everyone's going to report us." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/bz176.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: bz176"></a> |
-| Last tank alive against five | "Kolobanov setup. *(whispers)* No pressure." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kolobanov.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: kolobanov"></a> |
-| You drive into the lake | "Glub glub. *(sighs)* Lovely." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/drowned.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: drowned"></a> |
-| An ally shoots you | "That was a blue tank. Report button exists." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/friendly-fire.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: friendly-fire"></a> |
-| You win from 3+ tanks down | "Comeback win. They'll be salty." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/comeback.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: comeback"></a> |
-| Your third loss in a row | "Three losses. Want to go get a snack?" | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/loss-streak.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: loss-streak"></a> |
-| You earn Ace Tanker | "Ace Tanker. I'll pretend I'm not impressed." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/ace.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: ace"></a> |
-| You log in to the garage | "There you are. I was getting bored." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/greeting.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%20Play-c9a227?style=for-the-badge" alt="Play: greeting"></a> |
+| Loading into Prokhorovka | "Prokhorovka. Every bush has a TD in it. Assume so." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/prokhorovka.mp3"><img src="art/badges/play.svg" alt="Play: prokhorovka"></a> |
+| Loading into Mines | "Mines. King of the hill, for about ninety seconds." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/mines.mp3"><img src="art/badges/play.svg" alt="Play: mines"></a> |
+| Spawning in a KV-2 | "KV-2. Derp gun loaded. Pray." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kv2.mp3"><img src="art/badges/play.svg" alt="Play: kv2"></a> |
+| Spawning in a BZ-176 | "BZ-176. Everyone's going to report us." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/bz176.mp3"><img src="art/badges/play.svg" alt="Play: bz176"></a> |
+| Last tank alive against five | "Kolobanov setup. *(whispers)* No pressure." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kolobanov.mp3"><img src="art/badges/play.svg" alt="Play: kolobanov"></a> |
+| You drive into the lake | "Glub glub. *(sighs)* Lovely." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/drowned.mp3"><img src="art/badges/play.svg" alt="Play: drowned"></a> |
+| An ally shoots you | "That was a blue tank. Report button exists." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/friendly-fire.mp3"><img src="art/badges/play.svg" alt="Play: friendly-fire"></a> |
+| You win from 3+ tanks down | "Comeback win. They'll be salty." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/comeback.mp3"><img src="art/badges/play.svg" alt="Play: comeback"></a> |
+| Your third loss in a row | "Three losses. Want to go get a snack?" | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/loss-streak.mp3"><img src="art/badges/play.svg" alt="Play: loss-streak"></a> |
+| You earn Ace Tanker | "Ace Tanker. I'll pretend I'm not impressed." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/ace.mp3"><img src="art/badges/play.svg" alt="Play: ace"></a> |
+| You log in to the garage | "There you are. I was getting bored." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/greeting.mp3"><img src="art/badges/play.svg" alt="Play: greeting"></a> |
 
 Every map has 6 intros, 12 famous tanks have their own, and every situation has several takes, so she rarely repeats herself. [Full list of situations](#when-the-situational-lines-play).
 
@@ -124,6 +125,10 @@ World of Tanks\na\
 
 > [!IMPORTANT]
 > Every game patch changes the version folder. After a patch, move the files into the new `mods\<version>\` folder (or grab a newer release if the patch changed sound banks).
+
+### WGmods
+
+Hollow Bell is approved on **[WGmods](https://wgmods.net/8307/)**, Wargaming's official mod site, so you can also download it from there.
 
 ---
 
