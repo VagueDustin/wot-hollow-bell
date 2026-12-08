@@ -4,7 +4,7 @@
 
 # Hollow Bell for World of Tanks
 
-**A crew voice with opinions. 1,088 lines, 52 maps, and a crown she has not earned.**
+**A full voice overhaul that reacts to your battle. 1,088 lines, 52 maps, and a crown she has not earned.**
 
 <a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest/download/HollowBell-Setup.exe"><img src="art/badges/download-installer.svg" alt="Download the one-click installer"></a>
 <a href="https://wgmods.net/8307/"><img src="art/badges/wgmods.svg" alt="Hollow Bell on WGmods, Wargaming's official mod site"></a>
