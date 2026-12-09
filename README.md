@@ -41,6 +41,7 @@ Hollow Bell is from *Factions of Fate*, a board game by VagueDustin.
 - **Ace Tanker, First Class and medal lines now play.** The battle used to close before she could say them, so she saves them for the moment you're back in the garage.
 - **Garage lines wait for the garage.** Her greeting and streak remarks no longer play over the loading screen, and leaving a battle early resets the streak count.
 - **The installer survives Aslain's Mod Manager.** Its clean install used to wipe Hollow Bell on every mod update. See [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
+- **1.3.1:** fixes a rare bug where the garage could stay stuck on the battle map after a match.
 
 ## Hear her
 
@@ -82,9 +83,9 @@ Three separate `.wotmod` files. **The crew voice works on its own.** Add the Spo
 
 | Mod | What it does |
 |---|---|
-| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.3.0.wotmod`, about 45 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
-| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.3.0.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes Hollow Bell herself. Works with whatever crew voice you use. |
-| **Subtitles**<br><sub>`vaguedustin.hollowbell_subtitles_1.3.0.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
+| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.3.1.wotmod`, about 45 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
+| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.3.1.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes Hollow Bell herself. Works with whatever crew voice you use. |
+| **Subtitles**<br><sub>`vaguedustin.hollowbell_subtitles_1.3.1.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
 
 - **All 55 stock crew events** voiced: shots, penetrations, ricochets, non-pens, module and crew damage, fires, kills, ammo rack, base capture and the rest. A selectable voice has to cover every event or the missing ones go silent, so none are skipped.
 - **Several takes per event**, shuffled so you don't hear the same line twice in a row.
@@ -174,9 +175,9 @@ Hollow Bell is approved on **[WGmods](https://wgmods.net/8307/)**, Wargaming's o
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.hollowbell_voice_1.3.0.wotmod
-      vaguedustin.hollowbell_sixthsense_1.3.0.wotmod    (optional)
-      vaguedustin.hollowbell_subtitles_1.3.0.wotmod     (optional)
+      vaguedustin.hollowbell_voice_1.3.1.wotmod
+      vaguedustin.hollowbell_sixthsense_1.3.1.wotmod    (optional)
+      vaguedustin.hollowbell_subtitles_1.3.1.wotmod     (optional)
 ```
 
 > [!IMPORTANT]
