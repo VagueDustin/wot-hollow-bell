@@ -199,7 +199,13 @@ Run the installer and press **Uninstall**, or delete the `vaguedustin.hollowbell
 
 With Hollow Bell selected she also stays your voice in tanks with special commanders (event crews, crew skins with their own voice), which would normally swap in their own voice. Pick any other voice and special commanders work as usual.
 
-The spotted mod needs no setting: it plays on every sixth sense trigger whatever voice you use, and the icon is always replaced. Map and situational lines only play while Hollow Bell is your crew voice. To switch groups of lines off or adjust the subtitles, see [Settings](#settings).
+The spotted mod needs no setting: the chime plays on every sixth sense trigger whatever voice you use, and the icon is always replaced. Map and situational lines only play while Hollow Bell is your crew voice. To switch groups of lines off or adjust the subtitles, see [Settings](#settings).
+
+### Got Sergeant Biscuit too?
+
+[Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit) is the other crew voice by the same author. **Install as many voices as you like and pick one in Settings > Sound.** Each one only speaks while it's the voice you picked, so they never talk over each other.
+
+**Only one sixth-sense add-on can be installed at a time**, because both replace the same spotted sound and icon. If Sergeant Biscuit's is already installed, the installer asks whether to swap it for Hollow Bell's or keep it. Whichever one you keep, its spoken "spotted" line stays quiet while the other girl is your crew voice; the sound and icon still play.
 
 ### When her lines play
 
@@ -251,6 +257,7 @@ End-of-battle lines, Ace and medals need you to stay in the battle until it ends
 - **Aslain's Mod Manager:** its clean install removes mods it didn't install. The installer works around it, see [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
 - **Mod Menu:** optional. The settings page shows in Aslain's Mod Menu and in menus built on IzeBerg's ModsSettings API; the live subtitle preview needs Aslain's.
 - **Other voice mods:** fine. Each selectable voice adds its own entry to the voice list.
+- **Sergeant Biscuit:** fine side by side; keep one of the two sixth-sense add-ons. See [Got Sergeant Biscuit too?](#got-sergeant-biscuit-too).
 - **Other sixth sense sound mods:** the spotted mod remaps the `lightbulb`, `lightbulb_02` and `artillery_lightbulb` events. If another mod remaps the same events, only one wins, so keep one.
 - **Other sixth sense icon mods:** anything else that ships `gui/flash/sixthSense.swf` conflicts with the icon. Keep one.
 - **XVM:** XVM's `battle.xc` `sixthSense` block (offset, alpha, scale) still applies to the new icon. Set `"scale"` below 1 if you find her too big.
