@@ -20,7 +20,7 @@ World of Tanks 2.4.2.1 · works with XVM and Aslain's modpack · optional subtit
 
 Most crew voice mods re-record the game's built-in callouts, and that's where they stop: the same ~55 events every voice gets. Hollow Bell voices all of those too, then keeps going. A small script watches your battle and gives her **over 600 lines of her own** for moments the game has no voice line for: the map you loaded into, the tank you brought, being bottom tier, every thousand damage up to 10k, tanking double your health, being alone against five, drowning, getting shot by your own team, a comeback, a losing streak, and one kill away from a medal. She even keeps her voice when you drive a tank with a special commander.
 
-Hollow Bell is from *Factions of Fate*, a board game by VagueDustin.
+Hollow Bell is from *Factions of Fate*, my board game.
 
 <table>
 <tr>
@@ -203,7 +203,7 @@ The spotted mod needs no setting: the chime plays on every sixth sense trigger w
 
 ### Got Sergeant Biscuit too?
 
-[Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit) is the other crew voice by the same author. **Install as many voices as you like and pick one in Settings > Sound.** Each one only speaks while it's the voice you picked, so they never talk over each other.
+[Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit) is my other crew voice. **Install as many voices as you like and pick one in Settings > Sound.** Each one only speaks while it's the voice you picked, so they never talk over each other.
 
 **Only one sixth-sense add-on can be installed at a time**, because both replace the same spotted sound and icon. If Sergeant Biscuit's is already installed, the installer asks whether to swap it for Hollow Bell's or keep it. Whichever one you keep, its spoken "spotted" line stays quiet while the other girl is your crew voice; the sound and icon still play.
 
@@ -287,7 +287,7 @@ Intros only play while Hollow Bell is your crew voice, and only if you load in b
 
 ## Credits and license
 
-- **Hollow Bell** is a character from *Factions of Fate*, a board game by VagueDustin. Character, voice lines, voice design and the spotted sticker are © VagueDustin. **All rights reserved**: no redistribution or reuse without permission.
+- **Hollow Bell** is a character from *Factions of Fate*, my board game. Character, voice lines, voice design and the spotted sticker are © VagueDustin. **All rights reserved**: no redistribution or reuse without permission.
 - Sound banks built with [Audiokinetic Wwise](https://www.audiokinetic.com).
 - *World of Tanks* is a trademark of Wargaming. This is an unofficial fan mod, not made, endorsed or supported by Wargaming. It changes sound and interface files only and gives no gameplay advantage beyond what the stock sixth sense already shows.
 
