@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="art/hollow-bell-spotted.png" alt="Hollow Bell, chibi with a crown and a red exclamation mark, the mod's spotted icon" width="360">
+<img src="art/promo/cover.jpg" alt="Hollow Bell: full voice overhaul. She sits on a red throne in a white coat and a gold crown, a bell at her collar." width="100%">
 
 # Hollow Bell for World of Tanks
 
-**A full voice overhaul that reacts to your battle. 1,088 lines, 52 maps, and a crown she has not earned.**
+**A full voice overhaul that reacts to your battle. 1,092 lines, 52 maps, and a crown she has not earned.**
 
 <a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest/download/HollowBell-Setup.exe"><img src="art/badges/download-installer.svg" alt="Download the one-click installer"></a>
 <a href="https://wgmods.net/8307/"><img src="art/badges/wgmods.svg" alt="Hollow Bell on WGmods, Wargaming's official mod site"></a>
 <a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-World of Tanks 2.4.2.1 · works with XVM and Aslain's modpack · free · `.wotmod`
+World of Tanks 2.4.2.1 · works with XVM and Aslain's modpack · optional subtitles · free · `.wotmod`
 
 </div>
 
@@ -21,6 +21,26 @@ World of Tanks 2.4.2.1 · works with XVM and Aslain's modpack · free · `.wotmo
 Most crew voice mods re-record the game's built-in callouts, and that's where they stop: the same ~55 events every voice gets. Hollow Bell voices all of those too, then keeps going. A small script watches your battle and gives her **over 600 lines of her own** for moments the game has no voice line for: the map you loaded into, the tank you brought, being bottom tier, every thousand damage up to 10k, tanking double your health, being alone against five, drowning, getting shot by your own team, a comeback, a losing streak, and one kill away from a medal. She even keeps her voice when you drive a tank with a special commander.
 
 Hollow Bell is from *Factions of Fate*, a board game by VagueDustin.
+
+<table>
+<tr>
+<td width="50%"><img src="art/promo/reacts.jpg" alt="She reacts to your battle: Kolobanov setups, drowning, friendly fire, comebacks, losing streaks, two minutes left"></td>
+<td width="50%"><img src="art/promo/map.jpg" alt="She knows the map: 52 maps with 6 intros each, played during the countdown"></td>
+</tr>
+<tr>
+<td width="50%"><img src="art/promo/tanks-medals.jpg" alt="The tank you brought and the medal you earned: 12 meme tanks get an intro, and she chases medals with you"></td>
+<td width="50%"><img src="art/promo/keeps-score.jpg" alt="She keeps score and she cheers: damage, blocked damage, assist, tier and kill milestones"></td>
+</tr>
+</table>
+
+## New in 1.3
+
+- **Subtitles**, an optional third file. Every line she says in battle appears on screen as she says it, with one of nine expressions to match. See [Subtitles](#subtitles).
+- **A settings page in the Mod Menu.** Switch whole groups of her lines on or off, and move or resize the subtitles with a live preview. See [Settings](#settings).
+- **A 2,000 damage line**, so she now calls every 1,000 from 1,000 to 10,000.
+- **Ace Tanker, First Class and medal lines now play.** The battle used to close before she could say them, so she saves them for the moment you're back in the garage.
+- **Garage lines wait for the garage.** Her greeting and streak remarks no longer play over the loading screen, and leaving a battle early resets the streak count.
+- **The installer survives Aslain's Mod Manager.** Its clean install used to wipe Hollow Bell on every mod update. See [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
 
 ## Hear her
 
@@ -43,7 +63,7 @@ Press **Play** and the clip opens in your browser.
 | You earn Ace Tanker | "Ace Tanker! *(sweetly)* I'll pretend I'm not impressed. I am." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/ace.mp3"><img src="art/badges/play.svg" alt="Play: ace"></a> |
 | You log in to the garage | "There you are. I was getting bored." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/greeting.mp3"><img src="art/badges/play.svg" alt="Play: greeting"></a> |
 
-And a few more from the 1,088:
+And a few more from the 1,092:
 
 > **Spotted:** "Spotted! *(mischievously)* Everyone's looking at me."<br>
 > **Ricochet:** "Ricochet! You shot the sky. How romantic."<br>
@@ -58,22 +78,54 @@ Every map has 6 intros, 12 famous tanks have their own, and every situation has 
 
 ## What's inside
 
-Two separate `.wotmod` files, and they work independently. **The crew voice works on its own.** You only need the Spotted file if you also want the spotted chime, line and icon. You can also install Spotted by itself to get those with any other crew voice.
+Three separate `.wotmod` files. **The crew voice works on its own.** Add the Spotted file if you also want the spotted chime, line and icon, and the Subtitles file if you want her lines on screen. Spotted also works by itself with any other crew voice; Subtitles needs the crew voice.
 
 | Mod | What it does |
 |---|---|
-| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.2.0.wotmod`, about 44 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
-| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.2.0.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes the sticker at the top of this page. Works with whatever crew voice you use. |
+| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.3.0.wotmod`, about 45 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
+| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.3.0.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes Hollow Bell herself. Works with whatever crew voice you use. |
+| **Subtitles**<br><sub>`vaguedustin.hollowbell_subtitles_1.3.0.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
 
 - **All 55 stock crew events** voiced: shots, penetrations, ricochets, non-pens, module and crew damage, fires, kills, ammo rack, base capture and the rest. A selectable voice has to cover every event or the missing ones go silent, so none are skipped.
 - **Several takes per event**, shuffled so you don't hear the same line twice in a row.
 - **Map intros for 52 maps** during the countdown, including the 2024 reworks and Grand Battle maps, plus a generic line for any map added after this release.
-- **Situational lines** for first blood, rams, fire kills, long-range and higher-tier kills, damage milestones up to 10k, damage blocked, spotting assist, top or bottom tier, arty in the match, steamrolls, Kolobanov setups, odd deaths, friendly fire, base captures, two minutes left, tank intros, comebacks, Ace and First Class, medals, win and loss streaks, and a garage greeting.
+- **Situational lines** for first blood, rams, fire kills, long-range and higher-tier kills, damage milestones every 1,000 up to 10k, damage blocked, spotting assist, top or bottom tier, arty in the match, steamrolls, Kolobanov setups, odd deaths, friendly fire, base captures, two minutes left, tank intros, comebacks, Ace and First Class, medals, win and loss streaks, and a garage greeting.
 - **She cheers you on.** One kill short of Top Gun, Radley-Walters or Pool's Medal, she lets you know, and she gets properly excited when you're having a great game.
 - **She waits her turn.** Her lines go through the game's own voice queue, so she doesn't talk over herself in a busy fight, and a line that's no longer relevant is dropped.
 - **Callouts first, flavour second.** Most lines tell you what happened. About a third lean on WoT memes, and the bounces, non-pens and deaths are coy and personal.
 - **She outranks special commanders.** Pick her once and she stays your voice in every tank.
 - **The in-game voice volume slider works**, because she uses the game's crew voice channel.
+
+<img src="art/promo/spotted.jpg" alt="Spotted, with style: the light bulb becomes Hollow Bell, a bell chime rings the instant you're lit, and she tells you about it a moment later" width="100%">
+
+---
+
+## Subtitles
+
+<img src="art/promo/subtitles.jpg" alt="Subtitles with a face for every mood: her portrait and the line she is saying, in four example panels" width="100%">
+
+The Subtitles file puts every line she speaks in battle on screen for as long as she is saying it, beside a portrait whose expression fits the line: smug for a kill, alarmed for a fire, annoyed for a bounce.
+
+- It covers all 1,092 lines, the stock callouts and her own.
+- The panel sits near the bottom of the screen. It hides with the HUD and while the team list is open.
+- Subtitles show in battle. Her garage lines (greeting, medals, streaks) are voice only.
+- It is optional: untick it in the installer, or leave the file out, and nothing else changes.
+
+---
+
+## Settings
+
+<img src="art/promo/settings.jpg" alt="Her settings in the Mod Menu: one Hollow Bell page with tabs for voice lines, sixth sense and subtitles (a drawing of the page)" width="100%">
+
+If you have **Aslain's Mod Menu** (it comes with Aslain's modpack) or IzeBerg's **ModsSettings API**, Hollow Bell adds one page to it, with a tab for each part you installed. Every control has a tooltip.
+
+| Tab | What you can change |
+|---|---|
+| **Voice lines** | Six switches for her own lines: countdown lines, kill lines, damage, blocked and assist milestones, battle situation, battle results, and garage lines. Her standard crew callouts still follow Settings > Sound. |
+| **Sixth sense** | Her spoken "spotted" line. The bell chime and the icon stay. |
+| **Subtitles** | Show or hide them, show or hide her portrait, how high the panel sits, and how big it is. In Aslain's Mod Menu the real panel appears on screen while you move a control, so you see the result as you drag. Subtitle changes apply from the next battle. |
+
+The switch at the top of the page turns all of it off at once. No Mod Menu? Nothing is missing: everything is simply on.
 
 ---
 
@@ -81,38 +133,50 @@ Two separate `.wotmod` files, and they work independently. **The crew voice work
 
 ### One-click installer (recommended)
 
+<img src="art/promo/installer.jpg" alt="One-click installer: finds your game, shows you the exact folder before it writes anything" width="100%">
+
 1. Download **[HollowBell-Setup.exe](https://github.com/VagueDustin/wot-hollow-bell/releases/latest/download/HollowBell-Setup.exe)**.
 2. Run it. It finds World of Tanks on its own: Steam libraries, Wargaming Game Center, the installed-programs list, a client that's running right now, and the usual `C:\Games` folders. If you have more than one copy, the one you played most recently is ticked.
 3. Check the list, press **Install**, and confirm the folder it shows you (`...\mods\<game version>`). Nothing is written until you say yes.
 4. Start the game and pick **Hollow Bell** under Settings > Sound > voice messages.
 
-Not found? Press **Add folder...** and pick the folder that has `WorldOfTanks.exe` (for Steam, `World of Tanks` or the region folder inside it both work). The same window has **Uninstall**, and you can untick "spotted callout and icon" if you only want the voice.
+Not found? Press **Add folder...** and pick the folder that has `WorldOfTanks.exe` (for Steam, `World of Tanks` or the region folder inside it both work). The same window has **Uninstall**, and you can untick the spotted callout and icon, or the subtitles, if you only want the voice.
 
 > [!NOTE]
-> The installer isn't code-signed, so Windows SmartScreen may say "Windows protected your PC". Click **More info > Run anyway**. It only copies two `.wotmod` files into your game's `mods` folder.
+> The installer isn't code-signed, so Windows SmartScreen may say "Windows protected your PC". Click **More info > Run anyway**. It only copies up to three `.wotmod` files into your game's `mods` folder.
 
 The installer checks for a newer version when it opens, and the mod does too when you reach the garage, so you'll see a notice when an update is out. After a game patch, run the installer again: it reads the new version from the game and installs into the right folder.
 
+### Using Aslain's Mod Manager?
+
+Aslain's Mod Manager does a clean install by default: every time you update or change your mods, it empties the `mods` folder first, which removes any mod it didn't install itself, Hollow Bell included.
+
+The installer handles this for you. When it sees the manager's `Aslain_custom_mods` folder in your game folder, it also copies Hollow Bell into `Aslain_custom_mods\mods\version\`, and the manager puts everything in that folder back at the end of each install. **Uninstall** clears it again.
+
+Installing by hand? Copy the same `.wotmod` files into `Aslain_custom_mods\mods\version\` as well (the folder is really named `version`).
+
 ### From WGmods
 
-Hollow Bell is approved on **[WGmods](https://wgmods.net/8307/)**, Wargaming's official mod site, so you can also get it there.
+Hollow Bell is approved on **[WGmods](https://wgmods.net/8307/)**, Wargaming's official mod site, so you can also get it there. New versions appear there after its review, so the newest one is always here first.
 
 <details>
 <summary><b>Manual install</b></summary>
 
-1. Download both `.wotmod` files from the [latest release](https://github.com/VagueDustin/wot-hollow-bell/releases/latest).
+1. Download the `.wotmod` files you want from the [latest release](https://github.com/VagueDustin/wot-hollow-bell/releases/latest).
 2. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
 3. Copy the files into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
-4. Start the game.
+4. Delete any older `vaguedustin.hollowbell_*` files from that folder, so two versions don't load together.
+5. Start the game.
 
 ```
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.hollowbell_voice_1.2.0.wotmod
-      vaguedustin.hollowbell_sixthsense_1.2.0.wotmod
+      vaguedustin.hollowbell_voice_1.3.0.wotmod
+      vaguedustin.hollowbell_sixthsense_1.3.0.wotmod    (optional)
+      vaguedustin.hollowbell_subtitles_1.3.0.wotmod     (optional)
 ```
 
 > [!IMPORTANT]
@@ -122,7 +186,7 @@ World of Tanks\na\
 
 ### Uninstall
 
-Run the installer and press **Uninstall**, or delete the two `vaguedustin.hollowbell_*.wotmod` files from `mods\<version>\`. If Hollow Bell was your selected voice, the game falls back to the standard crew.
+Run the installer and press **Uninstall**, or delete the `vaguedustin.hollowbell_*.wotmod` files from `mods\<version>\` (and from `Aslain_custom_mods\mods\version\` if you use Aslain's Mod Manager). If Hollow Bell was your selected voice, the game falls back to the standard crew.
 
 ---
 
@@ -134,7 +198,7 @@ Run the installer and press **Uninstall**, or delete the two `vaguedustin.hollow
 
 With Hollow Bell selected she also stays your voice in tanks with special commanders (event crews, crew skins with their own voice), which would normally swap in their own voice. Pick any other voice and special commanders work as usual.
 
-The spotted mod needs no setting: it plays on every sixth sense trigger whatever voice you use, and the icon is always replaced. Map and situational lines only play while Hollow Bell is your crew voice.
+The spotted mod needs no setting: it plays on every sixth sense trigger whatever voice you use, and the icon is always replaced. Map and situational lines only play while Hollow Bell is your crew voice. To switch groups of lines off or adjust the subtitles, see [Settings](#settings).
 
 ### When her lines play
 
@@ -156,7 +220,7 @@ Most situational lines play once per battle. In battle they join the game's voic
 | `bell_kill_long_range` | you kill a tank 400 m or more away | once |
 | `bell_kills_3` | your third kill | once |
 | `bell_kills_5`, `bell_kills_7`, `bell_kills_9` | one kill short of Top Gun, Radley-Walters and Pool's Medal | once each |
-| `bell_damage_1k`, `bell_damage_3k` to `bell_damage_10k`, `bell_damage_own_hp` | your damage passes 1,000, then every 1,000 from 3,000 to 10,000, or your own tank's health (a big jump calls only the highest) | once each |
+| `bell_damage_1k` to `bell_damage_10k`, `bell_damage_own_hp` | your damage passes each 1,000 up to 10,000, or your own tank's health (a big jump calls only the highest) | once each |
 | `bell_blocked_half`, `bell_blocked_hp`, `bell_blocked_double` | damage blocked by your armor passes half, all, or double your tank's health | once each |
 | `bell_assist_1k`, `bell_assist_2k`, `bell_assist_3k`, `bell_assist_5k` | damage from your spotting and tracking passes that total | once each |
 | `bell_steamroll`, `bell_steamrolled` | your team is 7 or more tanks ahead, or behind | once each |
@@ -169,12 +233,12 @@ Most situational lines play once per battle. In battle they join the game's voic
 | `bell_two_minutes` | two minutes left on the clock | once |
 | `bell_death_drowned`, `bell_death_overturn`, `bell_death_fall` | you drown, flip over, or fall off the map | once |
 | `bell_victory`, `bell_defeat`, `bell_draw`, `bell_comeback` | the battle ends; comeback when you won after being 3 or more tanks down | once |
-| `bell_ace`, `bell_first_class` | Ace Tanker or First Class at the end | once |
-| `bell_medal_kolobanov`, `bell_medal_pool`, `bell_medal_radley`, `bell_medal_high_caliber`, `bell_medal_top_gun` | you earn that medal | once each |
-| `bell_streak_win3`, `bell_streak_loss3` | three wins or three losses in a row this session, said when you're back in the garage | once per streak |
-| `bell_greeting` | first time you reach the garage | once per session |
+| `bell_ace`, `bell_first_class` | you earn Ace Tanker or First Class, said when you're back in the garage | once |
+| `bell_medal_kolobanov`, `bell_medal_pool`, `bell_medal_radley`, `bell_medal_high_caliber`, `bell_medal_top_gun` | you earn that medal, said when you're back in the garage | once each |
+| `bell_streak_win3`, `bell_streak_loss3` | three wins or three losses in a row this session, said when you're back in the garage (leaving a battle early resets the count) | once per streak |
+| `bell_greeting` | first time the garage is on screen | once per session |
 
-End-of-battle lines and medals need you to stay in the battle until the results screen. Ammo rack kills can't be told apart from normal kills. Damage, blocked and assist totals come from the game's own battle stats, so they match your results screen.
+End-of-battle lines, Ace and medals need you to stay in the battle until it ends; the Ace and medal lines then play in the garage, before any streak remark. Ammo rack kills can't be told apart from normal kills. Damage, blocked and assist totals come from the game's own battle stats, so they match your results screen.
 
 </details>
 
@@ -183,6 +247,8 @@ End-of-battle lines and medals need you to stay in the battle until the results 
 ## Compatibility
 
 - **Tested on** World of Tanks 2.4.2.1 (NA, Steam client) with **Aslain's modpack and XVM** installed.
+- **Aslain's Mod Manager:** its clean install removes mods it didn't install. The installer works around it, see [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
+- **Mod Menu:** optional. The settings page shows in Aslain's Mod Menu and in menus built on IzeBerg's ModsSettings API; the live subtitle preview needs Aslain's.
 - **Other voice mods:** fine. Each selectable voice adds its own entry to the voice list.
 - **Other sixth sense sound mods:** the spotted mod remaps the `lightbulb`, `lightbulb_02` and `artillery_lightbulb` events. If another mod remaps the same events, only one wins, so keep one.
 - **Other sixth sense icon mods:** anything else that ships `gui/flash/sixthSense.swf` conflicts with the icon. Keep one.
@@ -196,6 +262,15 @@ The voice `.wotmod` isn't in the folder the running game reads. Check that it's 
 
 **I hear the stock bulb sound, not Bell.**
 The spotted `.wotmod` is missing, or another mod remaps the same sound events. Check for other sixth sense mods.
+
+**Hollow Bell disappeared after I updated my mods.**
+Aslain's Mod Manager empties the `mods` folder on every install. Run the Hollow Bell installer again: it also places her where the manager restores her from. See [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
+
+**How do I move, resize or turn off the subtitles?**
+On the Hollow Bell page in the Mod Menu, under the Subtitles tab. Without a Mod Menu, run the installer again with subtitles unticked, or delete the subtitles `.wotmod`.
+
+**She didn't say anything about my Ace Tanker.**
+Ace, First Class and medal lines play in the garage after the battle, and only if you stayed in the battle until it ended. They can also be switched off under Battle results in [Settings](#settings).
 
 **No map intro.**
 Intros only play while Hollow Bell is your crew voice, and only if you load in before the countdown ends. Event and fun modes have no map intro.
