@@ -37,7 +37,7 @@ Hollow Bell is from *Factions of Fate*, my board game.
 
 ## New in 1.4
 
-- **The 200 most played tanks** (NA, December 2026). Each one has three countdown intros and three kill lines, written around its reputation and its memes: 1,200 new lines. See [The tanks she knows](#the-tanks-she-knows).
+- **The 200 most played tanks** (NA, December 2026). Each one has three countdown intros and three kill lines, written around its reputation and its memes: 1,170 new lines. See [The tanks she knows](#the-tanks-she-knows).
 - **A cleaner voice.** Her android filter added a faint crackle to every line. It's gone, and she sounds the same otherwise.
 
 ## New in 1.3
