@@ -4,7 +4,7 @@
 
 # Hollow Bell for World of Tanks
 
-**A full voice overhaul that reacts to your battle. 1,092 lines, 52 maps, and a crown she has not earned.**
+**A full voice overhaul that reacts to your battle. 2,262 lines, 52 maps, the 200 most played tanks, and a crown she has not earned.**
 
 <a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest/download/HollowBell-Setup.exe"><img src="art/badges/download-installer.svg" alt="Download the one-click installer"></a>
 <a href="https://wgmods.net/8307/"><img src="art/badges/wgmods.svg" alt="Hollow Bell on WGmods, Wargaming's official mod site"></a>
@@ -18,7 +18,9 @@ World of Tanks 2.4.2.1 · works with XVM and Aslain's modpack · optional subtit
 
 ## Not just another voice pack
 
-Most crew voice mods re-record the game's built-in callouts, and that's where they stop: the same ~55 events every voice gets. Hollow Bell voices all of those too, then keeps going. A small script watches your battle and gives her **over 600 lines of her own** for moments the game has no voice line for: the map you loaded into, the tank you brought, being bottom tier, every thousand damage up to 10k, tanking double your health, being alone against five, drowning, getting shot by your own team, a comeback, a losing streak, and one kill away from a medal. She even keeps her voice when you drive a tank with a special commander.
+Most crew voice mods re-record the game's built-in callouts, and that's where they stop: the same ~55 events every voice gets. Hollow Bell voices all of those too, then keeps going. A small script watches your battle and gives her **over 1,800 lines of her own** for moments the game has no voice line for: the map you loaded into, the tank you brought, being bottom tier, every thousand damage up to 10k, tanking double your health, being alone against five, drowning, getting shot by your own team, a comeback, a losing streak, and one kill away from a medal. She even keeps her voice when you drive a tank with a special commander.
+
+And since 1.4: **she knows the 200 most played tanks.** Drive one and she has an intro for it during the countdown. Destroy one and she has a word about that tank by name.
 
 Hollow Bell is from *Factions of Fate*, my board game.
 
@@ -28,10 +30,15 @@ Hollow Bell is from *Factions of Fate*, my board game.
 <td width="50%"><img src="art/promo/map.jpg" alt="She knows the map: 52 maps with 6 intros each, played during the countdown"></td>
 </tr>
 <tr>
-<td width="50%"><img src="art/promo/tanks-medals.jpg" alt="The tank you brought and the medal you earned: 12 meme tanks get an intro, and she chases medals with you"></td>
+<td width="50%"><img src="art/promo/tanks-medals.jpg" alt="The tank you brought and the medal you earned: the 200 most played tanks each get an intro and a kill line, and she chases medals with you"></td>
 <td width="50%"><img src="art/promo/keeps-score.jpg" alt="She keeps score and she cheers: damage, blocked damage, assist, tier and kill milestones"></td>
 </tr>
 </table>
+
+## New in 1.4
+
+- **The 200 most played tanks** (NA, December 2026). Each one has three countdown intros and three kill lines, written around its reputation and its memes: 1,200 new lines. See [The tanks she knows](#the-tanks-she-knows).
+- **A cleaner voice.** Her android filter added a faint crackle to every line. It's gone, and she sounds the same otherwise.
 
 ## New in 1.3
 
@@ -53,6 +60,8 @@ Press **Play** and the clip opens in your browser.
 | Loading into Prokhorovka | "Prokhorovka. Every bush has a TD in it. Assume so." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/prokhorovka.mp3"><img src="art/badges/play.svg" alt="Play: prokhorovka"></a> |
 | Loading into Mines | "Mines. King of the hill, for about ninety seconds." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/mines.mp3"><img src="art/badges/play.svg" alt="Play: mines"></a> |
 | Spawning in a KV-2 | "KV-2. Derp gun loaded. Pray." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kv2.mp3"><img src="art/badges/play.svg" alt="Play: kv2"></a> |
+| Spawning in a Kampfpanzer 67 | "Kampfpanzer Sixty-seven. The most played tank around. How original." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kpz67.mp3"><img src="art/badges/play.svg" alt="Play: kpz67"></a> |
+| You destroy a Kampfpanzer 67 | "Got the Sixty-seven. Everyone owns one. Now one fewer." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/killed-kpz67.mp3"><img src="art/badges/play.svg" alt="Play: killed-kpz67"></a> |
 | Spawning in a BZ-176 | "BZ-176. Everyone's going to report us." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/bz176.mp3"><img src="art/badges/play.svg" alt="Play: bz176"></a> |
 | Last tank alive against five | "Kolobanov setup. *(whispers)* No pressure." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/kolobanov.mp3"><img src="art/badges/play.svg" alt="Play: kolobanov"></a> |
 | You drive into the lake | "Glub glub. *(sighs)* Lovely." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/drowned.mp3"><img src="art/badges/play.svg" alt="Play: drowned"></a> |
@@ -64,7 +73,7 @@ Press **Play** and the clip opens in your browser.
 | You earn Ace Tanker | "Ace Tanker! *(sweetly)* I'll pretend I'm not impressed. I am." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/ace.mp3"><img src="art/badges/play.svg" alt="Play: ace"></a> |
 | You log in to the garage | "There you are. I was getting bored." | <a href="https://vaguedustin.github.io/wot-hollow-bell/samples/greeting.mp3"><img src="art/badges/play.svg" alt="Play: greeting"></a> |
 
-And a few more from the 1,092:
+And a few more from the 2,262:
 
 > **Spotted:** "Spotted! *(mischievously)* Everyone's looking at me."<br>
 > **Ricochet:** "Ricochet! You shot the sky. How romantic."<br>
@@ -73,7 +82,7 @@ And a few more from the 1,092:
 > **Low health:** "Low health. Stop peeking."<br>
 > **Victory:** "We won. *(laughs)* Rigged in our favor for once."
 
-Every map has 6 intros, 12 famous tanks have their own, and every situation has several takes, so she rarely repeats herself. See [when her lines play](#when-her-lines-play) for the full list.
+Every map has 6 intros, each of the 200 tanks has 3 intros and 3 kill lines, and every situation has several takes, so she rarely repeats herself. See [when her lines play](#when-her-lines-play) for the full list.
 
 ---
 
@@ -83,14 +92,15 @@ Three separate `.wotmod` files. **The crew voice works on its own.** Add the Spo
 
 | Mod | What it does |
 |---|---|
-| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.3.1.wotmod`, about 45 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
-| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.3.1.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes Hollow Bell herself. Works with whatever crew voice you use. |
-| **Subtitles**<br><sub>`vaguedustin.hollowbell_subtitles_1.3.1.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
+| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.4.0.wotmod`, about 100 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
+| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.4.0.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes Hollow Bell herself. Works with whatever crew voice you use. |
+| **Subtitles**<br><sub>`vaguedustin.hollowbell_subtitles_1.4.0.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
 
 - **All 55 stock crew events** voiced: shots, penetrations, ricochets, non-pens, module and crew damage, fires, kills, ammo rack, base capture and the rest. A selectable voice has to cover every event or the missing ones go silent, so none are skipped.
 - **Several takes per event**, shuffled so you don't hear the same line twice in a row.
 - **Map intros for 52 maps** during the countdown, including the 2024 reworks and Grand Battle maps, plus a generic line for any map added after this release.
-- **Situational lines** for first blood, rams, fire kills, long-range and higher-tier kills, damage milestones every 1,000 up to 10k, damage blocked, spotting assist, top or bottom tier, arty in the match, steamrolls, Kolobanov setups, odd deaths, friendly fire, base captures, two minutes left, tank intros, comebacks, Ace and First Class, medals, win and loss streaks, and a garage greeting.
+- **The 200 most played tanks**, each with countdown intros and kill lines of their own. See [The tanks she knows](#the-tanks-she-knows).
+- **Situational lines** for first blood, rams, fire kills, long-range and higher-tier kills, damage milestones every 1,000 up to 10k, damage blocked, spotting assist, top or bottom tier, arty in the match, steamrolls, Kolobanov setups, odd deaths, friendly fire, base captures, two minutes left, comebacks, Ace and First Class, medals, win and loss streaks, and a garage greeting.
 - **She cheers you on.** One kill short of Top Gun, Radley-Walters or Pool's Medal, she lets you know, and she gets properly excited when you're having a great game.
 - **She waits her turn.** Her lines go through the game's own voice queue, so she doesn't talk over herself in a busy fight, and a line that's no longer relevant is dropped.
 - **Callouts first, flavour second.** Most lines tell you what happened. About a third lean on WoT memes, and the bounces, non-pens and deaths are coy and personal.
@@ -101,13 +111,42 @@ Three separate `.wotmod` files. **The crew voice works on its own.** Add the Spo
 
 ---
 
+## The tanks she knows
+
+During the countdown, if you're in one of the 200 most played tanks, she has something to say about it (three takes each). In battle, when **you** destroy one of them, she has a line for that tank by name (three takes each). Plus her old favourite, the Chrysler K.
+
+<details>
+<summary><b>All 200, by tier</b></summary>
+
+**Tier XI:** Ares 90 C · AS-XX 40 t · Black Rock · BV-111 · BZ-79 · CAV 71 · Executor · Fauteur · Gorilla · Hacker · Hirschkäfer · Imbattable · KR-1 · Leopard 120 · PTZ-78 · Pz. Neu · STK-2 · Strv 107-12 · T803 · Taschenratte · Vz. 63P · WZ-219
+
+**Tier X:** 60TP · AMX 13 105 · AMX 50 B · AMX M4 54 · Ares 90 · B-C 155 58 · B-C 25 t · Badger · BZ-75 · BZT-70 · Bélier · Canopener · Centurion AX · Coccodrillo · Concept 5 · Conqueror GC · CS-63 · DBV-152 · Dravec · Durendal · E 100 · E 50 M · EBR 105 · Foch 155 · Foch B · FV215b 183 · FV4005 · G.W. E 100 · Grille 15 · Ho-Ri 3 · IS-4 · IS-7 · Jg.Pz. E 100 · KPz 67 · Leopard 1 · M48 Patton · Manticore · Maus · Minotauro · Obj. 140 · Obj. 261 · Obj. 268 · Obj. 277 · Obj. 430U · Obj. 705A · Progetto 65 · Rhm. Pzw. · S. Conqueror · Sheridan · STB-1 · Strv 103B · T-100 LT · T110E3 · T110E4 · T110E5 · T57 Heavy · T92 HMC · Tesák · TVP T 50/51 · Type 5 H · Type 71 · UDES 15/16 · Victorious · Vz. 55 · WZ-113G FT · WZ-132-1
+
+**Tier IX:** 212A · AE Phase I · Ares 85 · B-C 155 55 · B-C 25 t AP · Char Futur 4 · Char Mle. 75 · Cobra · Collector · Conway · Donnola · Dragon's Soul · E 50 · E 75 · Fantôme · GSOR 1006/7 · HWK 40 · Jagdtiger · Jezevec · Jg.Pz. E 90 · Kolczatka · Kpz EK I · Kunze Panzer · Leopard PT A · Leox · M53/M55 · Obj. 257 · Obj. 430 · Obj. 704 · Predatore · Saryuda · SPHT · Strv 103-0 · T30 · T49 · T95 · Tiger-Maus · Type 4 H · Type 68 · VPz 57 · WT auf Pz. IV · Ziqiang · Šelma
+
+**Tier VIII:** 122 TM · Ares 75 · B-C 12 t · Blesk · Bourrasque · BZ-176 · Charioteer · CS-52 LIS · E 65 Zwilling · ELC EVEN 90 · GSOR 1008 · IS-3 · ISU-152 · Lorr. 155 51 · LT-432 · Löwe · M40/M43 · Progetto 46 · Prototipo 6 · Pz. 55 · Rhm.-B. WT · Saladin · SFAC 105 · Shadow · ShPTK-TVP · Skorpion · Skorpion G · Stridsyxa · Strv S1 · SU-130PM · T-44 · T28 Prototype · T32 · Tiger II · Type 57 · UDES 03 · VK 100.01 P · Windhund · XM57 · Škoda T 56
+
+**Tier VII:** E 25 · G.W. Panther · IS · Jg.Pz. 7 Pfanne · M12 · Super Hellcat · T20 · T25/2 · T29 · Tiger (P) · Tiger I
+
+**Tier VI:** E8 Sherman · FV304 · Hellcat · Jackson · KV-2 · M44 · M6 · T-34-85M · T-50-2 · T78 · Tiger 131 · VK 36.01 H · Škoda T 25
+
+**Tier V:** KV-1 · M10 RBFM · Wolverine
+
+**Tier IV:** M5 Stuart · Pz. III J
+
+</details>
+
+Her line about the tank you just destroyed beats her first blood, arty and higher-tier kill lines. A few rarer moments still come first: the medal chase at five, seven and nine kills, your third kill, and kills by ramming, by fire or from 400 m away. Each tank's kill line plays once per battle.
+
+---
+
 ## Subtitles
 
 <img src="art/promo/subtitles.jpg" alt="Subtitles with a face for every mood: her portrait and the line she is saying, in four example panels" width="100%">
 
 The Subtitles file puts every line she speaks in battle on screen for as long as she is saying it, beside a portrait whose expression fits the line: smug for a kill, alarmed for a fire, annoyed for a bounce.
 
-- It covers all 1,092 lines, the stock callouts and her own.
+- It covers all 2,262 lines, the stock callouts and her own.
 - The panel sits near the bottom of the screen. It hides with the HUD and while the team list is open.
 - Subtitles show in battle. Her garage lines (greeting, medals, streaks) are voice only.
 - It is optional: untick it in the installer, or leave the file out, and nothing else changes.
@@ -175,9 +214,9 @@ Hollow Bell is approved on **[WGmods](https://wgmods.net/8307/)**, Wargaming's o
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.hollowbell_voice_1.3.1.wotmod
-      vaguedustin.hollowbell_sixthsense_1.3.1.wotmod    (optional)
-      vaguedustin.hollowbell_subtitles_1.3.1.wotmod     (optional)
+      vaguedustin.hollowbell_voice_1.4.0.wotmod
+      vaguedustin.hollowbell_sixthsense_1.4.0.wotmod    (optional)
+      vaguedustin.hollowbell_subtitles_1.4.0.wotmod     (optional)
 ```
 
 > [!IMPORTANT]
@@ -219,7 +258,8 @@ Most situational lines play once per battle. In battle they join the game's voic
 | `bell_map_<map>` | about 2 s into the pre-battle countdown | once per battle |
 | `bell_tier_top`, `bell_tier_bottom` | countdown, when you're top or bottom tier (not in single-tier battles) | once |
 | `bell_arty_in_match` | countdown, only when the battle has artillery | once |
-| `bell_tank_<tank>` | countdown, in one of 12 famous tanks (KV-2, Type 5, Maus, Bat.-Chat., Obj. 268, FV4005, FV215b 183, Jg.Pz. E 100, Chrysler K, BZ-176, T95, Grille 15) | once |
+| `bell_tank_<tank>` | countdown, in one of [the tanks she knows](#the-tanks-she-knows) | once |
+| `bell_killed_<tank>` | you destroy one of the tanks she knows (beats first blood, arty and higher-tier kills; the medal chase, third kill, ram, fire and long-range kills come first) | once per tank |
 | `bell_first_blood` | your kill is the first of the battle | once |
 | `bell_kill_ram`, `bell_kill_fire` | you kill by ramming or by fire | once each |
 | `bell_arty_killed` | you kill an SPG | once |
@@ -276,6 +316,9 @@ Aslain's Mod Manager empties the `mods` folder on every install. Run the Hollow 
 
 **How do I move, resize or turn off the subtitles?**
 On the Hollow Bell page in the Mod Menu, under the Subtitles tab. Without a Mod Menu, run the installer again with subtitles unticked, or delete the subtitles `.wotmod`.
+
+**I killed a tank she knows and she said something else.**
+The medal chase at five, seven and nine kills, your third kill, and ram, fire and long-range kills come first. Each tank's kill line also plays once per battle, so a second kill on the same tank type gets a stock callout.
 
 **She didn't say anything about my Ace Tanker.**
 Ace, First Class and medal lines play in the garage after the battle, and only if you stayed in the battle until it ended. They can also be switched off under Battle results in [Settings](#settings).
