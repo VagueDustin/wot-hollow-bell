@@ -208,7 +208,7 @@ Hollow Bell is approved on **[WGmods](https://wgmods.net/8307/)**, Wargaming's o
 2. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
-3. Copy the files into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
+3. Copy the files into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.1`. If that folder isn't there, create it.
 4. Delete any older `vaguedustin.hollowbell_*` files from that folder, so two versions don't load together.
 5. Start the game.
 
@@ -308,7 +308,7 @@ End-of-battle lines, Ace and medals need you to stay in the battle until it ends
 ## FAQ
 
 **Hollow Bell isn't in the voice list.**
-The voice `.wotmod` isn't in the folder the running game reads. Check that it's in the highest `mods\<version>\` folder of the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
+The voice `.wotmod` isn't in the folder the running game reads. Check that it's in the `mods\<version>\` folder that matches the version in `version.xml`, in the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
 
 **I hear the stock bulb sound, not Bell.**
 The spotted `.wotmod` is missing, or another mod remaps the same sound events. Check for other sixth sense mods.
