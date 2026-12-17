@@ -161,7 +161,7 @@ The Subtitles file puts every line she speaks in battle on screen for as long as
 
 <img src="art/promo/settings.jpg" alt="Her settings in the Mod Menu: one Hollow Bell page with tabs for voice lines, sixth sense and subtitles (a drawing of the page)" width="100%">
 
-If you have **Aslain's Mod Menu** (it comes with Aslain's modpack) or IzeBerg's **ModsSettings API**, Hollow Bell adds one page to it, with a tab for each part you installed. Every control has a tooltip.
+If you have **[Aslain's Mod Menu](https://github.com/Aslain/modmenu/releases/latest)** or IzeBerg's **ModsSettings API**, Hollow Bell adds one page to it, with a tab for each part you installed. Every control has a tooltip.
 
 | Tab | What you can change |
 |---|---|
@@ -299,7 +299,7 @@ End-of-battle lines, Ace and medals need you to stay in the battle until it ends
 
 - **Tested on** World of Tanks 2.4.2.2 (NA, Steam client) with **Aslain's modpack and XVM** installed.
 - **Aslain's Mod Manager:** its clean install removes mods it didn't install. The installer works around it, see [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
-- **Mod Menu:** optional. The settings page shows in Aslain's Mod Menu and in menus built on IzeBerg's ModsSettings API; the live subtitle preview needs Aslain's.
+- **Mod Menu:** optional. The settings page shows in Aslain's Mod Menu and in menus built on IzeBerg's ModsSettings API; the live subtitle preview needs Aslain's. You do not need Aslain's modpack for it: [download the menu](https://github.com/Aslain/modmenu/releases/latest) and the [OpenWG Gameface](https://gitlab.com/openwg/wot.gameface/-/releases) loader it runs on, and put both `.wotmod` files in your `mods/<game version>` folder. If you use his modpack, you may already have both.
 - **Other voice mods:** fine. Each selectable voice adds its own entry to the voice list.
 - **Sergeant Biscuit:** fine side by side; keep one of the two sixth-sense add-ons. See [Got Sergeant Biscuit too?](#got-sergeant-biscuit-too).
 - **Other sixth sense sound mods:** the spotted mod remaps the `lightbulb`, `lightbulb_02` and `artillery_lightbulb` events. If another mod remaps the same events, only one wins, so keep one.
