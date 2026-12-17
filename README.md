@@ -10,7 +10,7 @@
 <a href="https://wgmods.net/8307/"><img src="art/badges/wgmods.svg" alt="Hollow Bell on WGmods, Wargaming's official mod site"></a>
 <a href="https://github.com/VagueDustin/wot-hollow-bell/releases/latest"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-World of Tanks 2.4.2.1 · works with XVM and Aslain's modpack · optional subtitles · free · `.wotmod`
+World of Tanks 2.4.2.2 · works with XVM and Aslain's modpack · optional subtitles · free · `.wotmod`
 
 </div>
 
@@ -42,6 +42,7 @@ Hollow Bell is from *Factions of Fate*, my board game.
 - **1.4.1:** she stays quiet when voice notifications are off. Before, her own lines could still play with voices switched off or the voice volume at zero.
 - **1.4.2:** fixed popping in her voice. Her android filter made a faint click pair every few seconds, easiest to hear on long notes. It's gone, and she sounds the same otherwise.
 - **1.4.3:** she no longer starts a line after you mute her. Before, if you turned voice notifications off or the voice volume to zero while one of her lines was waiting its turn, that line could still play.
+- **1.4.4:** updated for World of Tanks 2.4.2.2.
 
 ## New in 1.3
 
@@ -95,9 +96,9 @@ Three separate `.wotmod` files. **The crew voice works on its own.** Add the Spo
 
 | Mod | What it does |
 |---|---|
-| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.4.3.wotmod`, about 100 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
-| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.4.3.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes Hollow Bell herself. Works with whatever crew voice you use. |
-| **Subtitles**<br><sub>`vaguedustin.hollowbell_subtitles_1.4.3.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
+| **Crew voice**<br><sub>`vaguedustin.hollowbell_voice_1.4.4.wotmod`, about 100 MB</sub> | Adds **Hollow Bell** to Settings > Sound > voice messages. It's an extra choice and replaces nothing, so you can switch back to the stock crew any time. Includes the script for map intros and situational lines. |
+| **Spotted**<br><sub>`vaguedustin.hollowbell_sixthsense_1.4.4.wotmod`, about 1 MB</sub> | When you're spotted, a bell chime plays instantly and Bell says so, and the light bulb icon becomes Hollow Bell herself. Works with whatever crew voice you use. |
+| **Subtitles**<br><sub>`vaguedustin.hollowbell_subtitles_1.4.4.wotmod`, about 1 MB</sub> | Shows each line on screen while she says it, with her portrait beside it. Optional, and needs the crew voice. |
 
 - **All 55 stock crew events** voiced: shots, penetrations, ricochets, non-pens, module and crew damage, fires, kills, ammo rack, base capture and the rest. A selectable voice has to cover every event or the missing ones go silent, so none are skipped.
 - **Several takes per event**, shuffled so you don't hear the same line twice in a row.
@@ -209,17 +210,17 @@ Hollow Bell is approved on **[WGmods](https://wgmods.net/8307/)**, Wargaming's o
 2. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
-3. Copy the files into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.1`. If that folder isn't there, create it.
+3. Copy the files into `mods\<game version>\`, for example `mods\2.4.2.2\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.2`. If that folder isn't there, create it.
 4. Delete any older `vaguedustin.hollowbell_*` files from that folder, so two versions don't load together.
 5. Start the game.
 
 ```
 World of Tanks\na\
   mods\
-    2.4.2.1\
-      vaguedustin.hollowbell_voice_1.4.3.wotmod
-      vaguedustin.hollowbell_sixthsense_1.4.3.wotmod    (optional)
-      vaguedustin.hollowbell_subtitles_1.4.3.wotmod     (optional)
+    2.4.2.2\
+      vaguedustin.hollowbell_voice_1.4.4.wotmod
+      vaguedustin.hollowbell_sixthsense_1.4.4.wotmod    (optional)
+      vaguedustin.hollowbell_subtitles_1.4.4.wotmod     (optional)
 ```
 
 > [!IMPORTANT]
@@ -296,7 +297,7 @@ End-of-battle lines, Ace and medals need you to stay in the battle until it ends
 
 ## Compatibility
 
-- **Tested on** World of Tanks 2.4.2.1 (NA, Steam client) with **Aslain's modpack and XVM** installed.
+- **Tested on** World of Tanks 2.4.2.2 (NA, Steam client) with **Aslain's modpack and XVM** installed.
 - **Aslain's Mod Manager:** its clean install removes mods it didn't install. The installer works around it, see [Using Aslain's Mod Manager?](#using-aslains-mod-manager).
 - **Mod Menu:** optional. The settings page shows in Aslain's Mod Menu and in menus built on IzeBerg's ModsSettings API; the live subtitle preview needs Aslain's.
 - **Other voice mods:** fine. Each selectable voice adds its own entry to the voice list.
